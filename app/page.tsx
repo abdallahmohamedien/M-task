@@ -1,5 +1,5 @@
-import { assets } from "@/data/assets";
 
+import Dashboard from "@/components/Dashboard";
 export default function Home() {
   return (
     <div>
@@ -7,13 +7,7 @@ export default function Home() {
         Real-Time Assets Dashboard
       </h1>
 
-      <ul className="space-y-2">
-        {assets.map(asset => (
-          <li key={asset.id}>
-            {asset.name} - ${asset.price}
-          </li>
-        ))}
-      </ul>
+      <Dashboard />
     </div>
   );
 }
