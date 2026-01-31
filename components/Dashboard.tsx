@@ -83,7 +83,7 @@ export default function Dashboard() {
                                         "py-2 text-right font-semibold " +
                                         (asset.change >= 0
                                             ? "text-green-500"
-                                            : "text-red-500")
+                                            : "text-blue-500")
                                     }
                                 >
                                     ${asset.price}
